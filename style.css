@@ -973,3 +973,24 @@ footer{
     align-items:center !important;
     gap:10px !important;
 }
+
+/* MOBILE RIGHT SIDE OVERFLOW FIX */
+html, body {
+    max-width: 100%;
+    overflow-x: hidden !important;
+}
+
+.cart-sidebar {
+    position: fixed !important;
+    top: 0;
+    right: -100% !important;
+    width: 100% !important;
+    max-width: 400px;
+    height: 100vh;
+    z-index: 9999;
+    transition: right 0.3s ease;
+}
+
+.cart-sidebar.active {
+    right: 0 !important;
+}
